@@ -58,6 +58,6 @@ def dashboard(request):
 def log_failed_login(request):
     ip = request.META.get('REMOTE_ADDR')
     timestamp = datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-    with open('failed_logings.log', 'a') as f:
+    with open('failed_logins.log', 'a') as f:
         f.write(f"{timestamp} - Failed login attempt from IP: {ip}\n")
         
